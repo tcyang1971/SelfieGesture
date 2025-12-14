@@ -73,4 +73,8 @@ dependencies {
     // CameraX VideoCapture (可選) - 用於錄影功能
     implementation("androidx.camera:camera-video:$cameraxVersion")
 
+
+    // MediaPipe Tasks Vision
+    implementation("com.google.mediapipe:tasks-vision:0.10.29")// 請檢查最新版本
+
 }
